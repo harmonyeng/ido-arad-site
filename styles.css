@@ -9,7 +9,7 @@
   --paper-alt:    #F2EDE1;   /* רקע משני לסקשנים */
   --ink:          #1F2B25;   /* טקסט ראשי */
   --ink-soft:     #46564D;   /* טקסט משני */
-  --muted:        #66766C;   /* טקסט עמום (עומד ביחס ניגודיות) */
+  --muted:        #5A6A60;   /* טקסט עמום (עומד ביחס ניגודיות) */
   --rule:         #DDD5C6;   /* קווים */
   --accent:       #3D5A46;   /* ירוק מרווה כהה */
   --accent-hover: #2F4838;
@@ -128,7 +128,7 @@ a { color: inherit; }
   font-size: 16px;
   color: var(--ink-soft);
   text-decoration: none;
-  padding-block: 4px;
+  padding-block: 10px;
   border-bottom: 1px solid transparent;
   transition: color 140ms ease, border-color 140ms ease;
 }
@@ -228,7 +228,7 @@ a { color: inherit; }
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
-  text-decoration-color: var(--rule);
+  text-decoration-color: currentColor;
 }
 .link-quiet:hover { color: var(--ink); text-decoration-color: var(--accent); }
 
@@ -386,10 +386,13 @@ h2 {
 }
 .footer-nav a {
   color: var(--ink-soft);
-  text-decoration: none;
-  border-bottom: 1px solid transparent;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: currentColor;
+  text-underline-offset: 4px;
+  padding-block: 6px;
 }
-.footer-nav a:hover { border-bottom-color: var(--accent); color: var(--ink); }
+.footer-nav a:hover { text-decoration-color: var(--accent); color: var(--ink); }
 
 .footer-note { margin: 0; max-width: 60ch; }
 
@@ -472,4 +475,3 @@ h2 {
   .site-nav, .hero-actions, .skip-link, .btn { display: none; }
   body { background: #fff; color: #000; }
 }
-
